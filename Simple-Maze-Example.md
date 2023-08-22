@@ -4,6 +4,7 @@ Here is a simple example of making a maze.
 command /maze <size:number=5>:
 	trigger:
 		# load some structures
+		# In this scenario our structures are 2x2 in size
 		set {_room} to structure named "room"
 		set {_chest} to structure named "room_chest"
 		set {_wall} to structure named "wall"
